@@ -11,7 +11,7 @@
       <!-- Pricing Cards -->
       <div class="grid lg:grid-cols-3 gap-8 items-stretch">
         <!-- Standard -->
-        <div class="p-10 rounded-3xl border border-white/20 bg-white/5 backdrop-blur-2xl flex flex-col transition-all hover:border-white/30 hover:bg-white/10 group" 
+        <div class="p-6 sm:p-10 rounded-3xl border border-white/20 bg-white/5 backdrop-blur-2xl flex flex-col transition-all hover:border-white/30 hover:bg-white/10 group" 
              style="background-image: url('/pricing.png'); background-attachment: fixed; background-size: cover;">
           <div class="mb-8">
             <div class="w-10 h-10 text-emerald-400 mb-6">
@@ -34,7 +34,7 @@
         </div>
 
         <!-- Enhanced (Popular) -->
-        <div class="p-10 rounded-3xl border border-indigo-400/40 bg-white/5 backdrop-blur-2xl flex flex-col relative shadow-2xl shadow-indigo-500/5 transition-all hover:bg-white/10"
+        <div class="p-6 sm:p-10 rounded-3xl border border-indigo-400/40 bg-white/5 backdrop-blur-2xl flex flex-col relative shadow-2xl shadow-indigo-500/5 transition-all hover:bg-white/10"
              style="background-image: url('/pricing.png'); background-attachment: fixed; background-size: cover;">
           <div class="absolute top-8 right-8 bg-amber-500/20 border border-amber-500/30 text-amber-500 px-3 py-1 rounded-full text-[10px] font-black uppercase tracking-widest">Popular</div>
           <div class="mb-8">
@@ -58,7 +58,7 @@
         </div>
 
         <!-- Enterprise -->
-        <div class="p-10 rounded-3xl border border-white/20 bg-white/5 backdrop-blur-2xl flex flex-col transition-all hover:border-white/30 hover:bg-white/10 group"
+        <div class="p-6 sm:p-10 rounded-3xl border border-white/20 bg-white/5 backdrop-blur-2xl flex flex-col transition-all hover:border-white/30 hover:bg-white/10 group"
              style="background-image: url('/pricing.png'); background-attachment: fixed; background-size: cover;">
           <div class="mb-8">
             <div class="w-10 h-10 text-emerald-400 mb-6">

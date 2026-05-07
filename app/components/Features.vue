@@ -21,7 +21,7 @@
               </svg>
             </div>
             <div>
-              <h4 class="text-xl font-bold text-slate-900 mb-2">Gamified Contributions</h4>
+              <h4 class="text-lg sm:text-xl font-bold text-slate-900 mb-2">Gamified Contributions</h4>
               <p class="text-slate-500 font-medium leading-relaxed">
                 Streak tracking, impact badges, and achievement systems that reward quality contributions and retain community members.
               </p>
@@ -36,7 +36,7 @@
               </svg>
             </div>
             <div>
-              <h4 class="text-xl font-bold text-slate-900 mb-2">Micro-Contribution Architecture</h4>
+              <h4 class="text-lg sm:text-xl font-bold text-slate-900 mb-2">Micro-Contribution Architecture</h4>
               <p class="text-slate-500 font-medium leading-relaxed">
                 Complex tasks broken into 5-10 minute contributions, making open source accessible to everyone regardless of time or expertise.
               </p>
@@ -51,7 +51,7 @@
               </svg>
             </div>
             <div>
-              <h4 class="text-xl font-bold text-slate-900 mb-2">Mentorship Matching</h4>
+              <h4 class="text-lg sm:text-xl font-bold text-slate-900 mb-2">Mentorship Matching</h4>
               <p class="text-slate-500 font-medium leading-relaxed">
                 AI-powered pairing of experienced contributors with newcomers, fostering knowledge transfer and building stronger communities.
               </p>
@@ -66,7 +66,7 @@
               </svg>
             </div>
             <div>
-              <h4 class="text-xl font-bold text-slate-900 mb-2">Peer Validation Network</h4>
+              <h4 class="text-lg sm:text-xl font-bold text-slate-900 mb-2">Peer Validation Network</h4>
               <p class="text-slate-500 font-medium leading-relaxed">
                 Accept, edit, and reject workflows that improve AI models over time through community-driven quality signals.
               </p>
@@ -75,7 +75,7 @@
         </div>
 
         <!-- Right: Workflow Card -->
-        <div class="relative">
+        <div class="relative mt-8 lg:mt-0">
           <div class="bg-white p-8 rounded-[2.5rem] shadow-[0_40px_80px_-15px_rgba(0,0,0,0.08)] border border-slate-100">
             <div class="space-y-4">
               <!-- Step 1 -->

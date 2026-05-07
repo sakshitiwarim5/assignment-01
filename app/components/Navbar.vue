@@ -1,10 +1,10 @@
 <template>
-  <nav class="fixed top-0 left-0 w-full z-[100] transition-all duration-500 h-[110px]" 
+  <nav class="fixed top-0 left-0 w-full z-[100] transition-all duration-500 h-[70px] lg:h-[110px]"
        :class="[isScrolled || currentView === 'pricing' ? 'bg-white/80 backdrop-blur-xl border-b border-indigo-50 shadow-sm' : 'bg-transparent']">
-    <div class="max-w-[1920px] mx-auto px-[120px] h-full grid grid-cols-3 items-center">
+    <div class="max-w-[1920px] mx-auto px-4 sm:px-6 lg:px-16 xl:px-[120px] h-full grid grid-cols-3 items-center">
         <!-- Logo -->
         <div class="flex items-center justify-start">
-          <img src="/logo.png" alt="TechniDox Logo" class="h-12 w-auto object-contain" />
+          <img src="/logo.png" alt="TechniDox Logo" class="h-8 lg:h-12 w-auto object-contain" />
         </div>
         
         <!-- Desktop Nav -->

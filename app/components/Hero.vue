@@ -1,10 +1,18 @@
 <template>
   <section class="relative min-h-screen pt-32 pb-20 overflow-hidden flex items-center justify-center">
     <!-- Grid background is now global in app.vue -->
-    
+
+    <!-- Left Decorative Images (DecorativeElements1 on top, Container2 behind/below) -->
+    <img src="/Container2.png" alt="" aria-hidden="true" class="hidden lg:block absolute left-[-40px] top-[34%] w-[360px] pointer-events-none select-none z-[1] rotate-[-8deg]" />
+    <img src="/DecorativeElements1.png" alt="" aria-hidden="true" class="hidden lg:block absolute left-[10px] top-[21%] w-[340px] pointer-events-none select-none z-[2]" />
+
+    <!-- Right Decorative Images (overlapping) -->
+    <img src="/DecorativeElements3.png" alt="" aria-hidden="true" class="hidden lg:block absolute right-[10px] top-[21%] w-[360px] pointer-events-none select-none z-[2]" />
+    <img src="/DecorativeElements4.png" alt="" aria-hidden="true" class="hidden lg:block absolute right-[-40px] top-[34%] w-[340px] pointer-events-none select-none z-[1] rotate-[8deg]" />
+
     <!-- Hero Content -->
     <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-      <h1 class="font-['DM_Sans'] italic font-bold text-[64px] leading-[72px] tracking-tight mb-8">
+      <h1 class="font-['DM_Sans'] italic font-bold text-[32px] leading-[40px] sm:text-[46px] sm:leading-[54px] lg:text-[64px] lg:leading-[72px] tracking-tight mb-8">
         <span class="text-[#4338CA]">Documentation that&nbsp;</span>
         <span class="text-[#F59E0B]">builds&nbsp;</span>
         <span class="text-[#64748B]">itself,</span>
@@ -33,7 +41,7 @@
       </div>
 
       <!-- Feature List -->
-      <div class="flex flex-wrap items-center justify-center gap-x-10 gap-y-6">
+      <div class="flex flex-wrap items-center justify-center gap-x-10 gap-y-3 sm:gap-y-6">
         <div class="flex items-center gap-3">
           <div class="w-6 h-6 rounded-full bg-emerald-50 flex items-center justify-center">
             <svg class="w-4 h-4 text-emerald-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -61,39 +69,6 @@
       </div>
     </div>
 
-    <!-- Floating Background Elements -->
-    <!-- Left Card -->
-    <div class="absolute left-[-2%] top-[30%] hidden xl:block w-72 p-6 bg-white/80 backdrop-blur-xl rounded-[2rem] shadow-[0_32px_64px_-16px_rgba(79,70,229,0.1)] border border-white transform -rotate-6 animate-pulse-slow">
-       <div class="w-12 h-12 rounded-2xl bg-indigo-50 mb-6 flex items-center justify-center">
-          <div class="w-6 h-6 rounded-full border-2 border-indigo-200"></div>
-       </div>
-       <div class="space-y-3 mb-8">
-         <div class="h-2 w-3/4 bg-slate-100 rounded-full"></div>
-         <div class="h-2 w-full bg-slate-100 rounded-full"></div>
-         <div class="h-2 w-1/2 bg-slate-100 rounded-full"></div>
-       </div>
-       <div class="w-full h-12 bg-indigo-600/10 rounded-xl flex items-center justify-center text-indigo-600 font-bold text-sm">Send</div>
-    </div>
-
-    <!-- Right Card -->
-    <div class="absolute right-[-2%] top-[25%] hidden xl:block w-80 p-8 bg-white/80 backdrop-blur-xl rounded-[2rem] shadow-[0_32px_64px_-16px_rgba(79,70,229,0.1)] border border-white transform rotate-3 animate-pulse-slow" style="animation-delay: -2s;">
-       <div class="flex gap-2 mb-8">
-         <div class="w-2 h-2 rounded-full bg-slate-200"></div>
-         <div class="w-2 h-2 rounded-full bg-slate-200"></div>
-         <div class="w-2 h-2 rounded-full bg-slate-200"></div>
-       </div>
-       <div class="space-y-3 mb-10">
-         <div class="h-2 w-full bg-slate-50 rounded-full"></div>
-         <div class="h-2 w-full bg-slate-50 rounded-full"></div>
-         <div class="h-2 w-3/4 bg-slate-50 rounded-full"></div>
-       </div>
-       <div class="flex items-end gap-3 h-20">
-         <div class="w-1/4 h-[40%] bg-indigo-50 rounded-lg"></div>
-         <div class="w-1/4 h-[100%] bg-indigo-100 rounded-lg"></div>
-         <div class="w-1/4 h-[60%] bg-indigo-50 rounded-lg"></div>
-         <div class="w-1/4 h-[80%] bg-indigo-50 rounded-lg"></div>
-       </div>
-    </div>
   </section>
 </template>
 

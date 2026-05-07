@@ -31,7 +31,7 @@
         </div>
 
         <!-- Right Content: Status Card -->
-        <div class="relative group">
+        <div class="relative group mt-8 lg:mt-0">
           <!-- Background Glow -->
           <div class="absolute -inset-4 bg-slate-100 rounded-[2.5rem] -z-10 group-hover:bg-indigo-50/50 transition-colors duration-500"></div>
           
