@@ -3,16 +3,16 @@
     <!-- Grid background is now global in app.vue -->
 
     <!-- Left Decorative Images (DecorativeElements1 on top, Container2 behind/below) -->
-    <img src="/Container2.png" alt="" aria-hidden="true" class="hidden lg:block absolute left-[-40px] top-[34%] w-[360px] pointer-events-none select-none z-[1] rotate-[-8deg]" />
-    <img src="/DecorativeElements1.png" alt="" aria-hidden="true" class="hidden lg:block absolute left-[10px] top-[21%] w-[340px] pointer-events-none select-none z-[2]" />
+    <img src="/Container2.png" alt="" aria-hidden="true" class="hidden lg:block absolute left-[-35px] top-[32%] w-[300px] pointer-events-none select-none z-[1] rotate-[-8deg]" />
+    <img src="/DecorativeElements1.png" alt="" aria-hidden="true" class="hidden lg:block absolute left-[10px] top-[20%] w-[280px] pointer-events-none select-none z-[2]" />
 
     <!-- Right Decorative Images (overlapping) -->
-    <img src="/DecorativeElements3.png" alt="" aria-hidden="true" class="hidden lg:block absolute right-[10px] top-[21%] w-[360px] pointer-events-none select-none z-[2]" />
-    <img src="/DecorativeElements4.png" alt="" aria-hidden="true" class="hidden lg:block absolute right-[-40px] top-[34%] w-[340px] pointer-events-none select-none z-[1] rotate-[8deg]" />
+    <img src="/DecorativeElements3.png" alt="" aria-hidden="true" class="hidden lg:block absolute right-[10px] top-[20%] w-[300px] pointer-events-none select-none z-[2]" />
+    <img src="/DecorativeElements4.png" alt="" aria-hidden="true" class="hidden lg:block absolute right-[-35px] top-[32%] w-[280px] pointer-events-none select-none z-[1] rotate-[8deg]" />
 
     <!-- Hero Content -->
     <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-      <h1 class="font-['DM_Sans'] italic font-bold text-[32px] leading-[40px] sm:text-[46px] sm:leading-[54px] lg:text-[64px] lg:leading-[72px] tracking-tight mb-8">
+      <h1 class="font-['DM_Sans'] italic font-bold text-[26px] leading-[34px] sm:text-[36px] sm:leading-[44px] lg:text-[48px] lg:leading-[58px] tracking-tight mb-6">
         <span class="text-[#4338CA]">Documentation that&nbsp;</span>
         <span class="text-[#F59E0B]">builds&nbsp;</span>
         <span class="text-[#64748B]">itself,</span>
@@ -22,7 +22,7 @@
         <span class="text-[#F59E0B]">value</span>
       </h1>
 
-      <p class="max-w-4xl mx-auto text-lg md:text-xl text-slate-500 font-medium leading-relaxed mb-12">
+      <p class="max-w-3xl mx-auto text-sm md:text-base text-slate-500 font-medium leading-relaxed mb-10">
         AI-native platform that generates documentation from code, scores quality in real-time, 
         routes low confidence content to expert review, and delivers measurable ROI for enterprise teams.
       </p>
